@@ -1,0 +1,28 @@
+aid: krokul-com
+name: Krokul CRM
+description: 'Krokul CRM is a company surfaced via the API Evangelist harvest backlog (source: new-submission)
+  and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/krokul-com/apis.yml
+x-type: company
+x-source: harvest:new-submission
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-12-28'
+modified: '2026-12-28'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://krokul.com/en/
+- type: Documentation
+  url: https://app.krokul.com/api/v1/docs
+x-submission-notes: OWNER SUBMISSION. B2B CRM. OpenAPI https://app.krokul.com/api/v1/openapi.json; MCP
+  https://app.krokul.com/mcp (OAuth or API key). Free plan up to 3 users.
+x-submission-probe: 'probed 2026-12-28: site 200; OpenAPI 3.1.0, 216 paths; MCP initialize 401'

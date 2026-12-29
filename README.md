@@ -64,5 +64,150 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Krokul CRM is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://krokul.com/en/
+Krokul CRM is a B2B customer relationship management platform designed for contract‑based companies. It helps businesses manage deals, projects, profit, pricing, invoices and subscriptions in one system. The service offers features such as pipelines, quotes, client companies, margin tracking, stock reservations, ticketing with SLA, AI assistant, integrations and a public API for developers. A free plan is available for up to three users, with paid plans for larger teams.
+
+**Areas:** CRM · B2B · Sales · ProjectManagement · Integration
+
+## Krokul CRM on APIs.io
+
+Everything profiled for Krokul CRM is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/krokul-com/](https://apis.io/providers/krokul-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (22)
+
+- [Krokul CRM Account API](https://apis.io/apis/krokul-com/krokul-com-account-api/) — The key itself: which company and key a request runs as. Every key has this scope implicitly.
+- [Krokul CRM Activity API](https://apis.io/apis/krokul-com/krokul-com-activity-api/) — Activity feed: comments, calls and system events attached to deals, contacts and client companies.
+- [Krokul CRM Cards API](https://apis.io/apis/krokul-com/krokul-com-cards-api/) — Deals (sales cards): pipeline stages, amounts, line items, qualification.
+- [Krokul CRM Companies API](https://apis.io/apis/krokul-com/krokul-com-companies-api/) — Client companies (B2B accounts): requisites, hierarchy, segments, aggregates.
+- [Krokul CRM Contacts API](https://apis.io/apis/krokul-com/krokul-com-contacts-api/) — Contacts (people): create, update, deduplicate, merge, import.
+- [Krokul CRM Conversations API](https://apis.io/apis/krokul-com/krokul-com-conversations-api/) — Communications audit, read-only: chats from the website widget, Telegram, email and the support and sales agents — who is waiting for a reply, conversations…
+- [Krokul CRM Dicts API](https://apis.io/apis/krokul-com/krokul-com-dicts-api/) — Reference data: pipelines and stages, sources, lost reasons, tags, custom fields, currencies, client segments.
+- [Krokul CRM Documents API](https://apis.io/apis/krokul-com/krokul-com-documents-api/) — Documents (quotes, invoices, contracts, acts): header plus line items, versions, printing.
+- [Krokul CRM Files API](https://apis.io/apis/krokul-com/krokul-com-files-api/) — Attachments: links to external files (URL and title) — binaries are never stored.
+- [Krokul CRM Findings API](https://apis.io/apis/krokul-com/krokul-com-findings-api/) — Findings of the manager's AI agent: data-entry discipline and demo reviews per deal and manager, with a fix status and weekly trends. Admin keys only, off…
+- [Krokul CRM Payments API](https://apis.io/apis/krokul-com/krokul-com-payments-api/) — Payments: planned and actual, refunds, online payment links.
+- [Krokul CRM Prices API](https://apis.io/apis/krokul-com/krokul-com-prices-api/) — Pricing: price lists, discount rules, client terms, price resolution.
+- [Krokul CRM Products API](https://apis.io/apis/krokul-com/krokul-com-products-api/) — Product catalogue: items and services, variants, kits, links, categories, reserves.
+- [Krokul CRM Projects API](https://apis.io/apis/krokul-com/krokul-com-projects-api/) — Post-sale projects: created from won deals, hours budget (total or per month), time log.
+- [Krokul CRM Reports API](https://apis.io/apis/krokul-com/krokul-com-reports-api/) — Reports and analytics: conversion, stage duration, ABC/XYZ segments, generic report runner.
+- [Krokul CRM Setup API](https://apis.io/apis/krokul-com/krokul-com-setup-api/) — Sales-process structure, write side: create, change and archive pipelines, stages, sources, lost reasons and custom fields. Off by default — an admin grants…
+- [Krokul CRM Stock API](https://apis.io/apis/krokul-com/krokul-com-stock-api/) — Own stock accounting: movements, levels, transfers, locations.
+- [Krokul CRM Tasks API](https://apis.io/apis/krokul-com/krokul-com-tasks-api/) — Tasks: assignees, due dates, checklists, subtasks.
+- [Krokul CRM Tickets API](https://apis.io/apis/krokul-com/krokul-com-tickets-api/) — Support tickets: client requests with a response deadline (SLA), status flow, overdue detection.
+- [Krokul CRM Webhooks API](https://apis.io/apis/krokul-com/krokul-com-webhooks-api/) — Outgoing webhooks: subscriptions, delivery log, redelivery.
+- [Krokul CRM Wiki API](https://apis.io/apis/krokul-com/krokul-com-wiki-api/) — Staff knowledge base for AI agents: the folder tree, search, articles as Markdown (`wiki.read`), and creating or editing articles and folders in Markdown…
+- [Krokul CRM Xref API](https://apis.io/apis/krokul-com/krokul-com-xref-api/) — External references: map records of external systems to CRM entities; idempotent upserts for integrations.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Krokul Com Webhooks](https://apis.io/asyncapis/krokul-com/krokul-com-webhooks/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Krokul CRM Agentic Access](https://apis.io/agentic-access/krokul-com/krokul-com-agentic-access/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Krokul Com Context](https://apis.io/jsonld/krokul-com/krokul-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Krokul CRM API Rules](https://apis.io/rules/krokul-com/krokul-com-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Krokul CRM Authentication](https://apis.io/security/krokul-com/krokul-com-authentication/)
+- [Krokul CRM Domain Security](https://apis.io/security/krokul-com/krokul-com-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Krokul CRM Plans Pricing](https://apis.io/plans/krokul-com/krokul-com-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://krokul.com/en/)
+- [Documentation](https://app.krokul.com/api/v1/docs)
+- [Pricing](https://krokul.com/en/pricing/)
+- [Sign up](https://krokul.com/en/integrations/category/registers-ua/)
+- [Support](https://krokul.com/uk/help/)
+- [Blog](https://krokul.com/en/blog/)
+- [Security](https://krokul.com/en/security/)
+- [Terms of service](https://krokul.com/en/terms/)
+- [Privacy policy](https://krokul.com/en/privacy/)
+
+## API Evangelist rating
+
+**Kin Score 54.6** — strong · rubric 0.30.0 · scored 2026-12-29
+
+| Facet | Score |
+|---|---|
+| Discoverability | 75.0 |
+| Contract quality | 61.0 |
+| Contract governance | 79.1 |
+| Operational transparency | 16.7 |
+| Developer ergonomics | 35.0 |
+| Access clarity | 59.1 |
+
+**Agent readiness 61.5** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | — |
+| Event Surface Described | verified |
+| Agent Skills | unknown |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | yes |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 24.5** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/krokul-com/](https://apis.io/providers/krokul-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Krokul CRM: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/krokul-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
